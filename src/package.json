@@ -1,0 +1,14 @@
+{
+  "name": "speedtest-cli",
+  "version": "1.0",
+  "description": "Замер скорости скачивания",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
